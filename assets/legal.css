@@ -82,11 +82,9 @@ a:hover{text-decoration-thickness:2px}
 .doc-head .in{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
   width:min(1100px, 100% - 2*var(--gutter));margin-inline:auto;padding:14px 0}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);min-height:44px}
-.brand .mark{width:28px;height:28px;border-radius:50%;background:var(--inverse-bg);color:var(--inverse-fg);
-  display:grid;place-items:center;flex:none}
-.brand .voice{display:inline-flex;align-items:center;gap:2px;height:13px}
-.brand .voice i{display:block;width:2px;height:38%;border-radius:1px;background:currentColor}
-.brand .voice i:nth-child(2){height:80%}.brand .voice i:nth-child(3){height:55%}
+/* the Vitruvian emblem, used as a mask so it takes each palette's text colour */
+.brand .mark{width:36px;height:36px;flex:none;background:var(--fg);
+  -webkit-mask:url(/assets/logo-mark.png) center/contain no-repeat;mask:url(/assets/logo-mark.png) center/contain no-repeat}
 .brand .word{font-family:var(--display);font-size:20px;letter-spacing:-.025em;font-weight:640;line-height:1;white-space:nowrap}
 .brand .word em{font-style:italic;font-weight:560;color:var(--accent)}
 .doc-nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}

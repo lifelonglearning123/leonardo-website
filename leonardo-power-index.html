@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leonardo Power</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <script>document.documentElement.classList.add('js');try{var lpp=localStorage.getItem('lp-palette');if(lpp)document.documentElement.setAttribute('data-palette',lpp);}catch(e){}</script>
 <meta name="description" content="Leonardo Power designs and builds websites for small businesses, then gives them a voice, a memory and a CRM — so your site talks to customers 24/7 and knows who's calling.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -239,7 +242,10 @@ main[id],section[id]{scroll-margin-top:96px}
 }
 @keyframes navdrop{from{transform:translate(-50%,-40px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
 .brand{display:flex;align-items:center;gap:10px;margin-right:14px}
-.brand .mark{width:28px;height:28px;border-radius:50%;background:var(--inverse-bg);color:var(--inverse-fg);display:grid;place-items:center;overflow:hidden}
+/* the Vitruvian emblem, used as a mask so it takes each palette's text colour */
+.brand .mark{width:36px;height:36px;flex:none;background:var(--fg);
+  -webkit-mask:url(/assets/logo-mark.png) center/contain no-repeat;mask:url(/assets/logo-mark.png) center/contain no-repeat}
+footer .brand .mark{width:44px;height:44px}
 .brand .word{font-family:var(--display);font-size:21px;letter-spacing:-.025em;font-weight:640;line-height:1;white-space:nowrap}
 .brand .word em{font-style:italic;font-weight:560;color:var(--accent)}
 .nav-links{display:flex;gap:2px}
@@ -989,7 +995,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 120px;margin-top:40px}
 <!-- ═══════════════ NAV ═══════════════ -->
 <header class="nav" role="banner">
   <a class="brand" href="#top" aria-label="Leonardo Power — home">
-    <span class="mark" aria-hidden="true"><span class="voice"><i></i><i></i><i></i><i></i></span></span>
+    <span class="mark" aria-hidden="true"></span>
     <span class="word">Leonardo <em>Power</em></span>
   </a>
   <nav class="nav-links" aria-label="Sections">
@@ -1903,7 +1909,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 120px;margin-top:40px}
 <footer>
   <div class="wrap foot">
     <a class="brand" href="#top" aria-label="Leonardo Power — top of page">
-      <span class="mark" aria-hidden="true"><span class="voice still"><i></i><i></i><i></i><i></i></span></span>
+      <span class="mark" aria-hidden="true"></span>
       <span class="word">Leonardo <em>Power</em></span>
     </a>
     <div class="links">
